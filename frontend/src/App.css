@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.reels-root {
+  /* Take the full viewport and ignore parent padding so there is no white gutter */
+  position: fixed;
+  inset: 0; /* top:0; right:0; bottom:0; left:0 */
+  height: 100vh;
+  width: 100vw;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: black;
+  z-index: 50;
+}
+
+.reels-feed {
+  height: 100%;
+  width: 100%;
+  scroll-snap-type: y mandatory;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.reel-item {
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+  scroll-snap-align: start;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.reel-video {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  background: black;
+}
+
+.reel-overlay {
+  position: absolute;
+  bottom: 6%; /* place overlay near bottom */
+  left: 24px; /* keep it towards left like typical reels */
+  right: 24px;
+  transform: none;
+  max-width: 880px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  pointer-events: none; /* default so taps pass to video; enable on button */
+}
+
+.reel-desc {
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.05rem;
+  line-height: 1.2;
+  max-height: calc(1.2rem * 2.4); /* ~2 lines */
+  overflow: hidden;
+  display: -webkit-box;
+  line-clamp: 2;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  text-overflow: ellipsis;
+  pointer-events: auto;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.9);
+}
+
+.reel-visit {
+  pointer-events: auto;
+  align-self: flex-start;
+  background: rgba(255,255,255,0.95);
+  color: #111;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.reel-visit:hover {
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}

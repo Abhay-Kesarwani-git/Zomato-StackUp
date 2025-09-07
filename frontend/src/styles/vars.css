@@ -1,0 +1,22 @@
+:root {
+  /* color tokens */
+  --bg: #ffffff;
+  --card: #ffffff;
+  --text: #0b1220;
+  --muted: #556170;
+  --primary: #0066ff;
+  --primary-contrast: #ffffff;
+  --border: #e6eef9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1220;
+    --card: #071029;
+    --text: #e6eef9;
+    --muted: #9aa6b2;
+    --primary: #5ea8ff;
+    --primary-contrast: #07203a;
+    --border: #102434;
+  }
+}

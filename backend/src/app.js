@@ -8,9 +8,13 @@ const foodPartnerRoutes = require('./routes/food-partner.routes')
 
 const app = express();
 
+// Allow CORS from any origin. Use origin: true so the middleware reflects
+// the request origin in the Access-Control-Allow-Origin header while
+// keeping credentials enabled (cookies). This is safer than using '*'
+// when credentials: true is required.
 app.use(cors({
-    origin : 'https://zomato-stackup-backend.onrender.com',
-    credentials : true
+    origin: true,
+    credentials: true
 }))
 
 app.use(express.json());

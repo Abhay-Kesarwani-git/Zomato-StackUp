@@ -16,7 +16,7 @@ const UserRegister = () => {
       return;
     }
     console.log(fullName,email,password);
-    const response = await axios.post("http://localhost:3000/api/auth/user/register",{
+  const response = await axios.post("https://zomato-stackup-backend.onrender.com/api/auth/user/register",{
       fullName,
       email,
       password

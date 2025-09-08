@@ -16,7 +16,7 @@ const UserLogin = () => {
       return;
     }
     console.log(email,password);
-    const response = await axios.post("http://localhost:3000/api/auth/user/login",{
+  const response = await axios.post("https://zomato-stackup-backend.onrender.com/api/auth/user/login",{
       email,
       password
     },{
@@ -29,7 +29,7 @@ const UserLogin = () => {
   return (
     <div className="auth-container">
       {/* background video */}
-      <Video/>
+      {/* <Video/> */}
       <button
         className="auth-switch"
         onClick={() => navigate('/foodpartner/login')}

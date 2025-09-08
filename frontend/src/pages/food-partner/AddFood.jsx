@@ -56,7 +56,7 @@ const AddFood = () => {
         formData.append('description', description);
         formData.append("video", videoFile);
 
-        const response = await axios.post("http://localhost:3000/api/food/addfood", formData, {
+    const response = await axios.post("https://zomato-stackup-backend.onrender.com/api/food/addfood", formData, {
             withCredentials: true,
         }).then(response => response.data).catch(err => {
             window.alert("Unauthorised !! You are not a food Partner ", err);

@@ -14,7 +14,7 @@ const FoodPartnerLogin = () => {
       return;
     }
     console.log(email,password);
-    axios.post("http://localhost:3000/api/auth/foodpartner/login",{
+  axios.post("https://zomato-stackup-backend.onrender.com/api/auth/foodpartner/login",{
       email,
       password
     },{

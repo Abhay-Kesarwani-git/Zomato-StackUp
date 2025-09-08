@@ -18,7 +18,7 @@ const FoodPartnerRegister = () => {
       return;
     }
     console.log(fullName,businessName,email,password);
-    const response = await axios.post("http://localhost:3000/api/auth/foodpartner/register",{
+  const response = await axios.post("https://zomato-stackup-backend.onrender.com/api/auth/foodpartner/register",{
       fullName,
       businessName,
       email,

@@ -9,7 +9,7 @@ const foodPartnerRoutes = require('./routes/food-partner.routes')
 const app = express();
 
 app.use(cors({
-    origin : 'http://localhost:5173',
+    origin : 'https://zomato-stackup-backend.onrender.com',
     credentials : true
 }))
 
